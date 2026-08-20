@@ -1,0 +1,6 @@
+# 追加进目标机的 cordis.patch.yml（在其 - insert: 列表内加这两项）
+    - id: kassel-theme
+      name: '@local/kassel-theme'
+
+    - id: eva-pet
+      name: '@local/eva-pet'
